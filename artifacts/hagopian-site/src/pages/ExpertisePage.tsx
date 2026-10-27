@@ -187,7 +187,7 @@ export function ExpertisePage() {
                 { n: '49.5%',  label: 'average open rate',              client: 'P.Volve' },
                 { n: '$56K',   label: 'new sales from automations',     client: 'Cannadips' },
               ].map((s, i) => (
-                <div key={i} className="border-t border-[#2d3232]/10 pt-5">
+                <div key={i}>
                   <div className="text-2xl mb-1" style={{ fontFamily: SERIF }}>{s.n}</div>
                   <div className="text-[11px] uppercase tracking-[0.1em] text-[#2d3232]/70 leading-snug mb-1">{s.label}</div>
                   <div className="text-[10px] text-[#2d3232]/45" style={{ fontFamily: SANS }}>{s.client}</div>
