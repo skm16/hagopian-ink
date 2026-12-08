@@ -101,6 +101,8 @@ export function createClient(opts: JabClientOptions): JabClient {
     };
     if (includeSession && sessionId) {
       headers["Mcp-Session-Id"] = sessionId;
+      // Required by MCP spec 2025-06-18 on every post-initialize request; the WP adapter 400s without it.
+      headers["MCP-Protocol-Version"] = PROTOCOL_VERSION;
     }
     try {
       // Spread requestOptions first so SDK-owned fields (method/headers/body)
